@@ -1,3 +1,3 @@
 # Welcome to Geergit Documentation
 
-[test](/test)
+[test](/pyshivam/geergit-discussion/wiki/test)
