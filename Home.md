@@ -1,1 +1,1 @@
-Welcome to the geergit-discussion wiki!
+# Welcome to Geergit Documentation
