@@ -2,7 +2,11 @@
 
 Get complete privacy control for your android!
 
+-- **_Under development_** --
+
 ## Freemium
+
+---
 
 ### Protected IDs
 
@@ -20,7 +24,11 @@ Get complete privacy control for your android!
 
 - Add notes to profile
 
-## Lifetime
+## Lifetime (One time payment)
+
+Including everything in freemium
+
+---
 
 ### Protected IDs
 
@@ -33,4 +41,24 @@ Get complete privacy control for your android!
 - Google Service Framework (GSF)
 - Spoof Google Accounts (Gmail)
 
-## Premium
+## Premium (Subscription)
+
+Including everything in Lifetime
+
+---
+
+### Protected IDs
+
+- Device, Model, Brand, Fingerprint, etc
+- Spoof Browser UserAgent
+- increment imei by specified number on random
+- increment mobile number by specified number on random
+-
+
+### Features
+
+- Make device look more legit (hide root, xposed, mock location, etc)
+- Create groups of target apps
+- Backup/Restore app data
+- Upto 3 profile creation per App/Group
+- Upto 1 group creation with maximum of 3 apps
