@@ -6,7 +6,7 @@ Get complete privacy control for your android!
 
 ## Freemium
 
----
+<!-- --- -->
 
 ### Protected IDs
 
@@ -28,7 +28,7 @@ Get complete privacy control for your android!
 
 Including everything in freemium
 
----
+<!-- --- -->
 
 ### Protected IDs
 
@@ -45,7 +45,7 @@ Including everything in freemium
 
 Including everything in Lifetime
 
----
+<!-- --- -->
 
 ### Protected IDs
 
