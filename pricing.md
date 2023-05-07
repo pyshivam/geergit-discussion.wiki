@@ -2,7 +2,7 @@
 
 Get complete privacy control for your android!
 
--- **_Under development_** --
+-- **_Under development not finalized_** --
 
 ## Freemium
 
