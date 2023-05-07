@@ -49,10 +49,11 @@ Including everything in Lifetime
 
 ### Protected IDs
 
-- Device, Model, Brand, Fingerprint, etc
-- Spoof Browser UserAgent
+- Device, Model, Brand, Fingerprint, etc (comming soon)
+- Spoof Browser UserAgent (comming soon)
+- Import Device Emulator/Android Faker configs (comming soon)
 - increment imei by specified number on random
-- increment mobile number by specified number on random
+- increment mobile number by specified number on random (comming soon)
 -
 
 ### Features
@@ -69,19 +70,18 @@ Including everything in Premium
 
 <!-- --- -->
 
-### Protected IDs
+### Protected IDs (comming soon)
 
 - Hide vpn is connected
 - Hide developer options
 - Spoof time zone
 - Per app proxy (Socks 5/4, HTTP, HTTPS)
 
-### Features
+### Features (comming soon)
 
 - Fake GPS Location
 - Export app data to local storage
 - GDrive Backup/Restore of app data and profiles
-- Import Device Emulators/Android Faker configs into Geergit
 - Unlimited profile creation per App/Group
 - Unlimited group creation with unlimited apps
 - Beta version of Geergit which works on non-rooted devices
