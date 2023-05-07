@@ -62,3 +62,26 @@ Including everything in Lifetime
 - Backup/Restore app data
 - Upto 3 profile creation per App/Group
 - Upto 1 group creation with maximum of 3 apps
+
+## Alpha (Subscription) (Comming soon)
+
+Including everything in Premium
+
+<!-- --- -->
+
+### Protected IDs
+
+- Hide vpn is connected
+- Hide developer options
+- Spoof time zone
+- Per app proxy (Socks 5/4, HTTP, HTTPS)
+
+### Features
+
+- Fake GPS Location
+- Export app data to local storage
+- GDrive Backup/Restore of app data and profiles
+- Import Device Emulators/Android Faker configs into Geergit
+- Unlimited profile creation per App/Group
+- Unlimited group creation with unlimited apps
+- Beta version of Geergit which works on non-rooted devices
