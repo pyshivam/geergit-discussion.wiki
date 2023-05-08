@@ -53,14 +53,13 @@ Including everything in Lifetime
 - Import Device Emulator/Android Faker configs (comming soon)
 - increment imei by specified number on random
 - increment mobile number by specified number on random (comming soon)
--
 
 ### Features
 
 - Make device look more legit (hide root, xposed, mock location, etc)
 - Create groups of target apps
 - Backup/Restore app data
-- Upto 3 profile creation per App/Group
+- Upto 1 profile creation per App/Group
 - Upto 1 group creation with maximum of 3 apps
 
 ## Alpha (Subscription) (Comming soon)
@@ -77,11 +76,11 @@ Including everything in Premium
 
 ### Features (comming soon)
 
-- Fake GPS Location
-- Per app proxy (Socks 5/4, HTTP, HTTPS)
-- Spoof Browser UserAgent
-- Export app data to local storage
-- GDrive Backup/Restore of app data and profiles
+- Fake GPS Location (comming soon)
+- ~~Different proxy (Socks 5/4, HTTP, HTTPS) for different apps~~ (Is it possible?)
+- Spoof Browser UserAgent (comming soon)
+- Export app data to local storage (comming soon)
+- GDrive Backup/Restore of app data and profiles (comming soon)
 - Unlimited profile creation per App/Group (available)
 - Unlimited group creation with unlimited apps (available)
-- Beta version of Geergit which works on non-rooted devices
+- Beta version of Geergit which works on non-rooted devices (comming soon)
