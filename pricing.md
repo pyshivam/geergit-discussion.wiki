@@ -55,7 +55,6 @@ Including everything in Lifetime
 
 ### Features
 
-
 ## Alpha (Subscription) (Comming soon)
 
 Including everything in Premium
@@ -74,11 +73,11 @@ Including everything in Premium
 - ~~Different proxy (Socks 5/4, HTTP, HTTPS) for different apps~~ (Is it possible?)
 - Make device look more legit (hide root, xposed, mock location, etc)
 - Spoof Browser UserAgent (comming soon)
-- Backup/Restore app data
+- Backup/Restore app data (available)
 - Export app data to local storage (comming soon)
 - GDrive Backup/Restore of app data and profiles (comming soon)
 - Import Device Emulator/Android Faker configs (comming soon)
-- Create groups of target apps
+- Create groups of target apps (available)
 - Unlimited profile creation per App/Group (available)
 - Unlimited group creation with unlimited apps (available)
 - Beta version of Geergit which works on non-rooted devices (comming soon)
