@@ -55,8 +55,6 @@ Including everything in Lifetime
 
 ### Features
 
-- Upto 1 profile creation per App/Group
-- Upto 1 group creation with maximum of 3 apps
 
 ## Alpha (Subscription) (Comming soon)
 
