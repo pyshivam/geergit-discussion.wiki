@@ -1,83 +1,44 @@
 # Geergit Pricing
 
-Get complete privacy control for your android!
+Get complete privacy control for your Android!
 
--- **_Under development not finalized_** --
+## Pricing Table
 
-## Freemium
+| Features                                             | Freemium | Lifetime | Premium | Alpha |
+| ---------------------------------------------------- | -------- | -------- | ------- | ----- |
+| IMEI1                                                | ✔️       | ✔️       | ✔️      | ✔️    |
+| IMEI2                                                | ✔️       | ✔️       | ✔️      | ✔️    |
+| Hardware Serial                                      | ✔️       | ✔️       | ✔️      | ✔️    |
+| Bluetooth Mac                                        | ✔️       | ✔️       | ✔️      | ✔️    |
+| Wifi Mac                                             | ✔️       | ✔️       | ✔️      | ✔️    |
+| Wifi SSID                                            | ✔️       | ✔️       | ✔️      | ✔️    |
+| Mobile Number                                        | ✔️       | ✔️       | ✔️      | ✔️    |
+| Advertising ID                                       | ✔️       | ✔️       | ✔️      | ✔️    |
+| Country                                              |          | ✔️       | ✔️      | ✔️    |
+| SIM Operator                                         |          | ✔️       | ✔️      | ✔️    |
+| SIM MCC/MNC                                          |          | ✔️       | ✔️      | ✔️    |
+| SIM Subscriber                                       |          | ✔️       | ✔️      | ✔️    |
+| SIM Card Serial                                      |          | ✔️       | ✔️      | ✔️    |
+| Google Service Framework (GSF)                       |          | ✔️       | ✔️      | ✔️    |
+| Spoof Google Accounts (Gmail)                        |          | ✔️       | ✔️      | ✔️    |
+| Android ID                                           |          |          | ✔️      | ✔️    |
+| DRM Media                                            |          |          | ✔️      | ✔️    |
+| On click random all the values                       |          |          | ✔️      | ✔️    |
+| Make device look more legit (hide root, xposed, etc) |          |          |         | ✔️    |
+| mock location                                        |          |          |         | ✔️    |
+| Backup/Restore app data                              |          |          |         | ✔️    |
+| Create groups of target apps                         |          |          |         | ✔️    |
+| Profile creation per App and Group                   |          |          |         | ✔️    |
+| Add notes to profile                                 |          |          |         | ✔️    |
 
-<!-- --- -->
+**Freemium:** The Freemium membership provides access to a range of features that allow you to enhance your privacy control on Android.
 
-### Protected IDs
+**Lifetime:** The Lifetime membership includes all the features available in the Freemium plan and expands your capabilities with additional features. It also allows you to make a one-time payment and enjoy the benefits of Geergit for life.
 
-- IMEI1
-- IMEI2
-- Android ID
-- Advertising ID
-- Hardware Serial
-- Bluetooth Mac
-- Wifi Mac
-- Wifi SSID
-- Mobile Number
+**Premium:** By subscribing to the Premium membership, you unlock everything offered in the Freemium and Lifetime plans. Additionally, you gain access to upcoming features mentioned in the above table.
 
-### Features
+**Alpha:** The Alpha membership encompasses all the features provided in the Freemium, Lifetime, and Premium plans. It goes further to offer advanced features that are still under development. These features are not available in the other plans.
 
-- Add notes to profile
+Please note that the availability of certain features may vary depending on the membership level.
 
-## Lifetime (One time payment)
-
-Including everything in freemium
-
-<!-- --- -->
-
-### Protected IDs
-
-- Country
-- SIM Operator
-- SIM MCC/MNC
-- SIM Subscriber
-- SIM Card Serial
-- DRM Media
-- Google Service Framework (GSF)
-- Spoof Google Accounts (Gmail)
-
-## Premium (Subscription)
-
-Including everything in Lifetime
-
-<!-- --- -->
-
-### Protected IDs
-
-- Device, Model, Brand, Fingerprint, etc (coming soon)
-- increment imei by specified number on random
-- increment mobile number by specified number on random (coming soon)
-
-### Features
-
-## Alpha (Subscription) (coming soon)
-
-Including everything in Premium
-
-<!-- --- -->
-
-### Protected IDs (coming soon)
-
-- Hide vpn is connected
-- Hide developer options
-- Spoof time zone
-
-### Features (coming soon)
-
-- Fake GPS Location (coming soon)
-- ~~Different proxy (Socks 5/4, HTTP, HTTPS) for different apps~~ (Is it possible?)
-- Make device look more legit (hide root, xposed, mock location, etc)
-- Spoof Browser UserAgent (coming soon)
-- Backup/Restore app data (available)
-- Export app data to local storage (coming soon)
-- GDrive Backup/Restore of app data and profiles (coming soon)
-- Import Device Emulator/Android Faker configs (coming soon)
-- Create groups of target apps (available)
-- Unlimited profile creation per App/Group (available)
-- Unlimited group creation with unlimited apps (available)
-- Beta version of Geergit which works on non-rooted devices (coming soon)
+(_Note: This pricing information is subject to change as Geergit is still under development._)
